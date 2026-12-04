@@ -1,0 +1,55 @@
+THE REX - THE REX - INDEPENDENT CINEMA WEBSITE TEMPLATE (7 PAGES)
+========================================
+Version 1.0. A 7 page website in plain HTML, CSS and JavaScript.
+No framework, no build step, no external requests (no CDN fonts or scripts).
+
+1. WHAT IS INCLUDED
+-------------------
+index.html        Home
+whats-on.html     What is on this week
+film.html         Film page
+membership.html   Membership
+about.html        About the cinema
+contact.html      Visit and hire
+404.html          Not found page
+css/style.css     All styles, with a variables block at the top
+js/main.js        Mobile menu, scroll reveal, filters, form validation
+img/              Editable SVG artwork and favicon.svg
+docs/DOCUMENTATION.txt   This file
+
+2. QUICK START
+--------------
+1. Unzip the folder.
+2. Open index.html in a browser to preview the site.
+3. Edit the text in the HTML files with any text editor.
+4. Upload the whole folder to any static host (Netlify, GitHub Pages, Cloudflare Pages or regular web hosting).
+
+3. COLORS AND FONTS
+-------------------
+Open css/style.css. The :root block at the top controls the look:
+  --night, --card   page and card backgrounds
+  --cream, --ink    text
+  --red, --gold     accents
+  --font-display     condensed serif stack
+  --font-body        sans stack
+Fonts use system font stacks, so nothing loads from outside. To use a web font, add its @font-face rule at the top of style.css and update the font variables.
+
+4. REPLACING THE ARTWORK
+------------------------
+All pictures are SVG files in the img/ folder. Open them in any vector editor or text editor to change colors. To use your own photos, save them as JPG or WebP in img/ and change the file name in the matching <img> tag. Keep the width and height attributes to avoid layout jumps. Add an alt text that describes each picture.
+
+5. EDITING CONTENT
+------------------
+Screenings in whats-on.html are rows with a day, a time, a title and a screen. The film page is film.html, so duplicate it per film. The programme table on the home page uses the same rows.
+
+6. CONTACT FORM
+---------------
+The form validates in the browser. To receive messages, add an action URL to the <form> tag, for example the endpoint of a form service you already use, and set method="post". Without an action the form only shows the thank you notice and sends nothing.
+
+7. BROWSERS AND RESPONSIVE BEHAVIOR
+-----------------------------------
+Works in current Chrome, Edge, Firefox and Safari. Layouts adapt from phone to wide desktop. Animations stop when the visitor prefers reduced motion.
+
+8. LICENSE
+----------
+Extended license: use the template in your own and in client projects. Do not resell, redistribute or share the template files themselves. All sample names, places and texts are fictional placeholders.

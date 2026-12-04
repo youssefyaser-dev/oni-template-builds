@@ -1,0 +1,65 @@
+CASA PALABRA - LANGUAGE SCHOOL TEMPLATE - WEBSITE TEMPLATE
+===========================================================
+Version 1.0. A multi-page website in plain HTML, CSS and JavaScript.
+No framework, no build step, no external requests (no CDN fonts or scripts).
+
+1. WHAT IS INCLUDED
+-------------------
+index.html            Home: hero with stacked class cards, course rows, method, timetable preview, quotes, taster CTA
+courses.html          Six courses, exams and one to one, level guide
+method.html           The lesson, four promises, what happens after class
+teachers.html         Six teacher profiles and a hiring note
+timetable.html        Weekday and Saturday groups, holidays
+prices.html           Four prices, discounts, payment and refunds
+enrol.html            Enrolment form, placement test, what happens next
+contact.html          Contact details, directions, message form
+404.html              Not found page
+css/style.css          All styles, with a variables block at the top
+js/main.js             Mobile menu, scroll reveal, filters and form validation
+img/                   Logo mark, favicon and the artwork used on the pages
+docs/DOCUMENTATION.txt This file
+
+2. QUICK START
+--------------
+1. Unzip the folder.
+2. Open index.html in a browser to preview the site.
+3. Edit the text in the HTML files with any text editor.
+4. Upload the whole folder to any static host (Netlify, GitHub Pages,
+   Cloudflare Pages or regular web hosting).
+
+3. COLORS AND FONTS
+-------------------
+Open css/style.css. The :root block at the top controls the look:
+
+  --paper     warm paper background
+  --paper2    darker band background
+  --ink       text
+  --muted     secondary text
+  --blue      primary accent and footer
+  --gold      highlights and button
+  --clay      small labels and course numbers
+
+4. HOW THE PAGES ARE BUILT
+--------------------------
+Sections use .sec-grid, a two column grid with a 190px label column on the
+left and the content on the right. On mobile it becomes one column and the
+label sits above the content.
+The tilted cards on the home page are .stack and .cc. They are absolutely
+positioned and rotated on desktop, and become normal stacked blocks below
+720px, so they never overlap on a phone.
+Course rows are .row: number, title, hours, price. Add a row by copying one
+line and changing the four cells.
+
+5. FORMS
+--------
+The contact form is front-end only: it validates the fields and shows a
+success message. To receive messages, point the form at your own endpoint
+(Formspree, Netlify Forms or a script on your server) and remove the
+data-sample-form attribute in the form tag.
+
+6. LICENSE
+----------
+Extended license. Use the template in your own and client projects.
+Do not resell or redistribute the template files themselves.
+
+All names, people, numbers and case studies in this template are placeholders.

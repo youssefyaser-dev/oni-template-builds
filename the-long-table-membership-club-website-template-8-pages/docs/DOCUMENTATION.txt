@@ -1,0 +1,72 @@
+THE LONG TABLE - SUPPER CLUB WEBSITE TEMPLATE WEBSITE TEMPLATE
+============================================================
+Version 1.0. A 9 page website in plain HTML, CSS and JavaScript.
+No framework, no build step, no external requests (no CDN fonts or scripts).
+
+1. WHAT IS INCLUDED
+-------------------
+index.html            Home: hero, featured dinners, story, how it works, testimonials, call to action
+dinners.html          Dinners page with 8 sample entries and a category filter
+dinner.html           Detail page: gallery, description, specification table, related entries
+seatings.html         Seatings: steps, three price plans, FAQ accordion
+about.html            Story, numbers, values and team
+contact.html          Form with validation, address, opening hours, map graphic
+404.html              Not found page
+css/style.css         All styles, with a variables block at the top
+js/main.js            Mobile menu, scroll reveal, filter, form validation
+img/                  Hero, 8 entry images, 4 team images and favicon (all editable SVG)
+docs/DOCUMENTATION.txt   This file
+
+2. QUICK START
+--------------
+1. Unzip the folder.
+2. Open index.html in a browser to preview the site.
+3. Edit the text in the HTML files with any text editor.
+4. Upload the whole folder to any static host (Netlify, GitHub Pages, Cloudflare Pages or regular web hosting).
+
+3. COLORS, FONTS AND SHAPES
+---------------------------
+Open css/style.css. The :root block at the top controls the look:
+  --bg, --paper        page and card backgrounds
+  --ink, --muted       text colors
+  --line               borders
+  --accent             main brand color
+  --accent-2           highlight color
+  --dark               dark sections and footer
+  --font-head, --font-body   font stacks (system fonts, no downloads)
+  --head-weight, --head-case, --head-style   heading weight, capitalization and italics
+  --radius             corner rounding
+The sample drawings use their own colors inside each SVG file in img/.
+
+4. EDITING ENTRIES
+------------------
+Each card in dinners.html is one block:
+  <a class="card" href="dinner.html" data-cat="Category"> ... </a>
+The data-cat value is used by the filter buttons. To add a category, add a button with a matching data-filter value. The detail page (dinner.html) is a template: duplicate it for each entry and link the cards to the copies.
+
+5. REPLACING THE DRAWINGS WITH PHOTOS
+-------------------------------------
+Images are SVG files in img/ used through <img> tags. Replace a file with your own photo and update the src (for example img/item-1.jpg). Images fill their containers and are cropped to fit, so use landscape photos about 1200 x 800 px.
+
+6. FORMS
+--------
+The contact form validates required fields in the browser. By default it shows a thank you note and does not send anything. To receive messages:
+  1. Create an endpoint with a form service of your choice (for example Formspree, Getform or your own server).
+  2. Add action="YOUR_URL" method="post" to the <form> tag in contact.html.
+  3. Keep the data-form attribute so the validation still runs.
+
+7. NAVIGATION
+-------------
+The header and footer are repeated in each page. When you add a page, copy the header and footer from an existing page and add the link in each file. The current page is marked with aria-current="page".
+
+8. BROWSER SUPPORT AND ACCESSIBILITY
+------------------------------------
+Works in current Chrome, Edge, Firefox and Safari. Semantic landmarks, a skip link, keyboard-friendly menu and accordion, visible focus styles, and scroll animations that switch off for visitors who prefer reduced motion. Check color contrast again if you change the palette.
+
+9. SAMPLE CONTENT
+-----------------
+All names, prices, addresses and phone numbers are made-up sample content. Replace them with your own before publishing.
+
+10. LICENSE
+-----------
+Extended license. Use the template in your own sites and client projects. Do not resell, redistribute or share the template files themselves.

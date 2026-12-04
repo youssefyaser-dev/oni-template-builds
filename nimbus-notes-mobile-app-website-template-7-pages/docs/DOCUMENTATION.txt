@@ -1,0 +1,61 @@
+NIMBUS NOTES - MOBILE APP TEMPLATE - WEBSITE TEMPLATE
+======================================================
+Version 1.0. A multi-page website in plain HTML, CSS and JavaScript.
+No framework, no build step, no external requests (no CDN fonts or scripts).
+
+1. WHAT IS INCLUDED
+-------------------
+index.html            Home: hero with phone mockup, features, sync steps, screenshots, pricing, FAQ
+features.html         Six features and what the app leaves out
+screenshots.html      Three phone frames and a walkthrough
+pricing.html          Free and Plus, comparison table, discounts
+support.html          Help topics and a contact form
+download.html         Platform list and beta signup
+404.html              Not found page
+css/style.css          All styles, with a variables block at the top
+js/main.js             Mobile menu, scroll reveal, filters and form validation
+img/                   Logo mark, favicon and the artwork used on the pages
+docs/DOCUMENTATION.txt This file
+
+2. QUICK START
+--------------
+1. Unzip the folder.
+2. Open index.html in a browser to preview the site.
+3. Edit the text in the HTML files with any text editor.
+4. Upload the whole folder to any static host (Netlify, GitHub Pages,
+   Cloudflare Pages or regular web hosting).
+
+3. COLORS AND FONTS
+-------------------
+Open css/style.css. The :root block at the top controls the look:
+
+  --bg        lavender page background
+  --bg2       peach gradient end
+  --ink       text
+  --muted     secondary text
+  --violet    primary accent
+  --coral     small accent
+  --mint      success and step badges
+
+4. HOW THE PAGES ARE BUILT
+--------------------------
+The phone on the home and download pages is built from divs: .phone, .screen
+and .note. Change the text inside the notes to match your product.
+Store buttons are .store links with an inline SVG icon. Replace the href with
+your real store URL.
+The floating header uses position:sticky with a rounded .bar, so it lifts off
+the page as you scroll.
+
+5. FORMS
+--------
+The contact form is front-end only: it validates the fields and shows a
+success message. To receive messages, point the form at your own endpoint
+(Formspree, Netlify Forms or a script on your server) and remove the
+data-sample-form attribute in the form tag.
+
+6. LICENSE
+----------
+Extended license. Use the template in your own and client projects.
+Do not resell or redistribute the template files themselves.
+
+All names, people, numbers and case studies in this template are placeholders.

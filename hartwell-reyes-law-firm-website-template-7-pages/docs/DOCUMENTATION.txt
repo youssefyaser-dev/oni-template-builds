@@ -1,0 +1,45 @@
+HARTWELL & REYES - HTML WEBSITE TEMPLATE
+============================================================
+Version 1.0. A seven page static website template: law firm.
+
+1. WHAT IS INCLUDED
+- index.html            Home
+- practice-areas.html    Practice areas (filterable list)
+- family-law.html        Single item page
+- how-we-work.html       How we work: steps, price plans, FAQ
+- lawyers.html           Our lawyers: people, values, numbers
+- contact.html          Contact form, opening hours, map graphic
+- 404.html              Not found page
+- css/style.css         One stylesheet (colors, fonts and radius are CSS variables at the top)
+- js/main.js            Mobile menu, scroll reveal, list filter, form check (no libraries)
+- img/                  Favicon. All other artwork is inline SVG you can edit in the HTML.
+
+2. QUICK START
+Unzip the folder and open index.html in a browser. No build step, no install, no internet connection needed.
+Upload the whole folder to any static host (Netlify, GitHub Pages, Cloudflare Pages, or normal web hosting).
+
+3. CHANGE COLORS, FONTS AND CORNERS
+Open css/style.css. The first lines define variables:
+  --bg page background        --ink main text          --muted soft text
+  --accent main brand color   --accent2 second color   --onaccent text on accent buttons
+  --surface light panels      --card card background   --line borders
+  --dark footer / dark areas  --r corner radius
+  --head heading font stack   --body text font stack
+Fonts use system stacks, so nothing is downloaded. To use a web font, add the link tag in each page head and put its name first in --head or --body.
+
+4. EDIT CONTENT
+Open any .html file in a code editor and replace the text. Each list card is one block. Copy a whole card element to add another. Set data-cat on a card to the name of a filter button to make the filter work. Add a button with the same data-filter value.
+Contact details are also repeated in the footer of every page. Search and replace them.
+
+5. ARTWORK
+The pictures are simple SVG illustrations placed inline. Replace an inline svg with an img tag pointing to your own photo (for example img/photo.jpg). Keep the parent .art element so the sizing stays the same.
+
+6. CONTACT FORM
+The form checks the required fields in the browser. To receive messages, set the form action to your form service address and method to post, then remove the data-form attribute (or keep the script and add your own submit code).
+
+7. BROWSER SUPPORT
+Current Chrome, Edge, Firefox and Safari. Responsive from small phones to wide desktop screens. Animations stop when a visitor has reduced motion turned on.
+
+8. CREDITS AND LICENSE
+All text is sample content written for this template, and all names, addresses and numbers are made up. All artwork is original SVG made for this template. No third-party code or fonts are used.
+Extended license: use in your own projects and client projects. Do not resell or redistribute the template files themselves.
