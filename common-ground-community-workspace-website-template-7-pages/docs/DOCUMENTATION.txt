@@ -1,0 +1,61 @@
+COMMON GROUND - COMMUNITY WORKSPACE TEMPLATE - WEBSITE TEMPLATE
+================================================================
+Version 1.0. A multi-page website in plain HTML, CSS and JavaScript.
+No framework, no build step, no external requests (no CDN fonts or scripts).
+
+1. WHAT IS INCLUDED
+-------------------
+index.html            Home: hero, numbers, four spaces, events list, membership, quote, room hire
+spaces.html           Each space described, room hire table
+events.html           Programme with a filter and weekly fixtures
+membership.html       Three tiers and the house rules
+about.html            Story, the building and the team
+contact.html          Form, address and opening hours
+404.html              Not found page
+css/style.css          All styles, with a variables block at the top
+js/main.js             Mobile menu, scroll reveal, filters and form validation
+img/                   Logo mark, favicon and the artwork used on the pages
+docs/DOCUMENTATION.txt This file
+
+2. QUICK START
+--------------
+1. Unzip the folder.
+2. Open index.html in a browser to preview the site.
+3. Edit the text in the HTML files with any text editor.
+4. Upload the whole folder to any static host (Netlify, GitHub Pages,
+   Cloudflare Pages or regular web hosting).
+
+3. COLORS AND FONTS
+-------------------
+Open css/style.css. The :root block at the top controls the look:
+
+  --bg        paper background
+  --paper     form fields
+  --ink       text and rules
+  --muted     secondary text
+  --terra     terracotta accent
+  --olive     olive accent
+  --sand      hover band
+
+4. HOW THE PAGES ARE BUILT
+--------------------------
+Headlines use a condensed uppercase stack and body text a serif, which gives
+the magazine feel. Swap --font-head or --font-body to change it.
+Sections are marked with a .num label (01, 02, 03) so the page reads as a
+numbered editorial spread.
+Events are one <a class='ev'> row each: date block, title, arrow.
+The building drawing is inline SVG in index.html and about.html.
+
+5. FORMS
+--------
+The contact form is front-end only: it validates the fields and shows a
+success message. To receive messages, point the form at your own endpoint
+(Formspree, Netlify Forms or a script on your server) and remove the
+data-sample-form attribute in the form tag.
+
+6. LICENSE
+----------
+Extended license. Use the template in your own and client projects.
+Do not resell or redistribute the template files themselves.
+
+All names, people, numbers and case studies in this template are placeholders.
